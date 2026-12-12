@@ -401,6 +401,7 @@
     {
       "category": "telephony",
       "country": "US",
+      "error": "PageChangedError: missing agent, concurrency, infra or call rate",
       "evidence": "Select Country Country United States (Twilio) United States (Twilio Toll Free) India (Twilio) Australia (Twilio) Germany (Twilio) Spain (Twilio) United Kingdom (Twilio) Mexico (Twilio) France (Twilio) Japan (Twilio) Canada (Twilio) Italy (Twilio) Indonesia (Twilio) Philippines (Twilio) Malaysia (Twilio) Thailand (Twilio) United States (Telnyx) India(Telnyx) Canada(Telnyx) $ 0.015 /min",
       "id": "retell/retell-twilio/any/pay-as-you-go",
       "limits": null,
@@ -417,7 +418,7 @@
       "provider": "retell",
       "since": "2026-10-28",
       "source_url": "https://www.retellai.com/pricing",
-      "status": "ok",
+      "status": "failed",
       "tax_included": null
     },
     {

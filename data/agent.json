@@ -118,6 +118,7 @@
     },
     {
       "category": "agent",
+      "error": "PageChangedError: no pay-as-you-go 'starts at' price",
       "evidence": "Bolna AI starts at $0.06 per minute (about ₹5.52) on pay-as-you-go",
       "id": "bolna/bolna-ai/any/pay-as-you-go",
       "limits": null,
@@ -134,11 +135,12 @@
       "provider": "bolna",
       "since": "2026-10-28",
       "source_url": "https://www.bolna.ai/pricing",
-      "status": "ok",
+      "status": "failed",
       "tax_included": null
     },
     {
       "category": "agent",
+      "error": "PageChangedError: no pay-as-you-go 'starts at' price",
       "evidence": "$300 for 6,500 minutes (~4.6¢/min)",
       "id": "bolna/bolna-ai/any/pilot-300",
       "limits": {
@@ -159,11 +161,12 @@
       "provider": "bolna",
       "since": "2026-10-28",
       "source_url": "https://www.bolna.ai/pricing",
-      "status": "ok",
+      "status": "failed",
       "tax_included": null
     },
     {
       "category": "agent",
+      "error": "PageChangedError: no pay-as-you-go 'starts at' price",
       "evidence": "$500 for 12,000 minutes (~4.2¢/min)",
       "id": "bolna/bolna-ai/any/pilot-500",
       "limits": {
@@ -184,11 +187,12 @@
       "provider": "bolna",
       "since": "2026-10-28",
       "source_url": "https://www.bolna.ai/pricing",
-      "status": "ok",
+      "status": "failed",
       "tax_included": null
     },
     {
       "category": "agent",
+      "error": "PageChangedError: missing agent, concurrency, infra or call rate",
       "evidence": "Advanced Denoising +$0.005/min",
       "id": "retell/advanced-denoising/any/pay-as-you-go",
       "limits": null,
@@ -205,11 +209,12 @@
       "provider": "retell",
       "since": "2026-10-28",
       "source_url": "https://www.retellai.com/pricing",
-      "status": "ok",
+      "status": "failed",
       "tax_included": null
     },
     {
       "category": "agent",
+      "error": "PageChangedError: missing agent, concurrency, infra or call rate",
       "evidence": "AI Quality Assurance First 100 minutes free $0.10/min",
       "id": "retell/ai-quality-assurance/any/pay-as-you-go/100-up",
       "limits": null,
@@ -226,7 +231,7 @@
       "provider": "retell",
       "since": "2026-10-28",
       "source_url": "https://www.retellai.com/pricing",
-      "status": "ok",
+      "status": "failed",
       "tax_included": null,
       "volume": {
         "min": 100.0,
@@ -235,6 +240,7 @@
     },
     {
       "category": "agent",
+      "error": "PageChangedError: missing agent, concurrency, infra or call rate",
       "evidence": "Batch Call +$0.005/dial",
       "id": "retell/batch-call/any/pay-as-you-go",
       "limits": null,
@@ -251,11 +257,12 @@
       "provider": "retell",
       "since": "2026-10-28",
       "source_url": "https://www.retellai.com/pricing",
-      "status": "ok",
+      "status": "failed",
       "tax_included": null
     },
     {
       "category": "agent",
+      "error": "PageChangedError: missing agent, concurrency, infra or call rate",
       "evidence": "Branded Call +$0.10/outbound call",
       "id": "retell/branded-call/any/pay-as-you-go",
       "limits": null,
@@ -272,11 +279,12 @@
       "provider": "retell",
       "since": "2026-10-28",
       "source_url": "https://www.retellai.com/pricing",
-      "status": "ok",
+      "status": "failed",
       "tax_included": null
     },
     {
       "category": "agent",
+      "error": "PageChangedError: missing agent, concurrency, infra or call rate",
       "evidence": "Knowledge Base +$0.005/minute",
       "id": "retell/knowledge-base/any/pay-as-you-go",
       "limits": null,
@@ -293,11 +301,12 @@
       "provider": "retell",
       "since": "2026-10-28",
       "source_url": "https://www.retellai.com/pricing",
-      "status": "ok",
+      "status": "failed",
       "tax_included": null
     },
     {
       "category": "agent",
+      "error": "PageChangedError: missing agent, concurrency, infra or call rate",
       "evidence": "PII Removal +$0.01/min",
       "id": "retell/pii-removal/any/pay-as-you-go",
       "limits": null,
@@ -314,11 +323,12 @@
       "provider": "retell",
       "since": "2026-10-28",
       "source_url": "https://www.retellai.com/pricing",
-      "status": "ok",
+      "status": "failed",
       "tax_included": null
     },
     {
       "category": "agent",
+      "error": "PageChangedError: missing agent, concurrency, infra or call rate",
       "evidence": "Retell Voice Infra $0.055/minute",
       "id": "retell/retell-voice-infra/any/pay-as-you-go",
       "limits": null,
@@ -335,11 +345,12 @@
       "provider": "retell",
       "since": "2026-10-28",
       "source_url": "https://www.retellai.com/pricing",
-      "status": "ok",
+      "status": "failed",
       "tax_included": null
     },
     {
       "category": "agent",
+      "error": "PageChangedError: missing agent, concurrency, infra or call rate",
       "evidence": "Safety Guardrails +$0.005/min",
       "id": "retell/safety-guardrails/any/pay-as-you-go",
       "limits": null,
@@ -356,11 +367,12 @@
       "provider": "retell",
       "since": "2026-10-28",
       "source_url": "https://www.retellai.com/pricing",
-      "status": "ok",
+      "status": "failed",
       "tax_included": null
     },
     {
       "category": "agent",
+      "error": "PageChangedError: missing agent, concurrency, infra or call rate",
       "evidence": "Voice AI Pay-as-you-go Enterprise Price $0.07-$0.31/minute",
       "id": "retell/voice-agent/any/pay-as-you-go",
       "limits": {
@@ -381,7 +393,7 @@
       "provider": "retell",
       "since": "2026-10-28",
       "source_url": "https://www.retellai.com/pricing",
-      "status": "ok",
+      "status": "failed",
       "tax_included": null
     },
     {
