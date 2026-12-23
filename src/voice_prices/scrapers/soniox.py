@@ -106,7 +106,12 @@ def parse(text: str) -> list[Scraped]:
                 hourly.group(0),
             )
         )
-    tts = _section(text, _TTS_HEAD, "How the pricing works")
+    tts_end = (
+        "Speech translation API pricing"
+        if "Speech translation API pricing" in text[text.find(_TTS_HEAD) :]
+        else "How the pricing works"
+    )
+    tts = _section(text, _TTS_HEAD, tts_end)
     if "Real-time (streaming)" not in tts:
         raise PageChangedError("no TTS mode header")
     found = 0
